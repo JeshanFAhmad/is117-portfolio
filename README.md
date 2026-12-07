@@ -1,34 +1,39 @@
-# AI Career Atlas
+# Jeshan Ahmad — Portfolio
 
-**Explore the roles shaping the growing AI industry.** This project researches new and evolving careers such as AI Forward Deployed Engineer, AI Engineer, AI Product Manager, and AI Safety & Evaluation specialist.
+Welcome to my portfolio! I am a student interested in combining creativity and technology through software development, artificial intelligence, and digital projects.
 
-🌐 **Website:** https://jeshanfahmad.github.io/is117-portfolio/
+This website showcases my projects, career research, and development work. My goal is to continue building technical skills while creating useful and creative experiences.
 
-## What you’ll find
+## Projects
 
-- Plain-language role profiles: what people do, where they work, and how roles differ
-- Common skills, tools, and experience employers ask for
-- Learning plans and project ideas for building evidence of those skills
-- A research guide for comparing real job descriptions as titles evolve
+### AI Career Atlas
+A research project exploring careers in the artificial intelligence industry, including AI Engineer and AI Forward Deployed Engineer.
 
-## Browse the site
+- [Visit the Website](https://jeshanfahmad.github.io/is117-portfolio/)
+- [View GitHub Repository](https://github.com/JeshanFAhmad/is117-portfolio)
 
-- [Role library](https://jeshanfahmad.github.io/is117-portfolio/roles/)
-- [Career guide](https://jeshanfahmad.github.io/is117-portfolio/guide/)
+### Everyday — White T-Shirt Store
+A storefront project focused on creating a simple shopping experience for a minimalist white T-shirt brand.
 
-## Run locally
+- [Visit Version A](https://jeshanfahmad.github.io/is117-my-brand-studio/)
+- [Visit Version B](https://jeshanfahmad.github.io/is117-my-brand-studio-versionB/)
+- [View GitHub Repository](https://github.com/JeshanFAhmad/is117-my-brand-studio)
 
-```sh
-npm install
-npm run docs:dev
-```
+### White T-Shirt Research
+Research and planning for the Everyday brand, including its target audience, competitors, and design decisions.
 
-Build the static site with `npm run docs:build`. GitHub Actions publishes the generated site to GitHub Pages whenever changes are pushed to `main`.
+- [View Research Repository](https://github.com/JeshanFAhmad/117-white-tshirt-reasearch)
 
-## Research approach
+## Career Interests
 
-AI job titles are inconsistent and change quickly. Treat titles as clues, compare responsibilities across postings, and note the date and source for every claim. The role pages are starting points for research, not guarantees about every employer’s definition.
+My current career interest is becoming an **AI Engineer**. I am also exploring AI Forward Deployed Engineering because it combines technical problem-solving with working on practical solutions.
 
-## Contributing
+## Professional Links
 
-Add a source-backed role or update an existing profile. Include source links and the date reviewed so readers can check how current the information is.
+- [GitHub Profile](https://github.com/JeshanFAhmad)
+- LinkedIn: Add your LinkedIn profile URL here.
+- Résumé: Add your résumé link here when available.
+
+## About This Portfolio
+
+This portfolio will continue to grow as I complete projects, improve my technical skills, and explore career opportunities.
