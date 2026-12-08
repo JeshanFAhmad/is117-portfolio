@@ -49,7 +49,15 @@ A career-research website that organizes information about emerging AI roles, sk
 A storefront project built around a simple white T-shirt brand, with an emphasis on clear product information and an uncomplicated shopping experience.
 
 - [View Version A](https://jeshanfahmad.github.io/is117-my-brand-studio/)
+  
+  Version A Preview:
+  <img width="1909" height="958" alt="image" src="https://github.com/user-attachments/assets/2c4384ae-feb2-44b5-9695-e0c312d4aa64" />
+
 - [View Version B](https://jeshanfahmad.github.io/is117-my-brand-studio-versionB/)
+  
+  Version B Preview:
+  <img width="938" height="497" alt="image" src="https://github.com/user-attachments/assets/abf31083-4560-4b1e-810f-3c404440e1aa" />
+
 - [View the GitHub repository](https://github.com/JeshanFAhmad/is117-my-brand-studio)
 
 ## Connect
