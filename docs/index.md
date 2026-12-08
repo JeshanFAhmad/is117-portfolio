@@ -37,15 +37,9 @@ My current career goal is to work toward becoming an **AI Engineer**. I’m also
 
 ## Projects
 
-The previews below show the actual published projects, so visitors can see the work before opening the full site. Use the links if a preview does not load in your browser.
-
 ### AI Career Atlas
 
 A career-research website that organizes information about emerging AI roles, skills, tools, and ways to compare real job descriptions.
-
-<div class="project-preview">
-  <iframe src="https://jeshanfahmad.github.io/is117-portfolio/roles/" title="AI Career Atlas live website preview" loading="lazy"></iframe>
-</div>
 
 - [Open the live site](/roles/)
 - [View the GitHub repository](https://github.com/JeshanFAhmad/is117-portfolio)
@@ -54,19 +48,9 @@ A career-research website that organizes information about emerging AI roles, sk
 
 A storefront project built around a simple white T-shirt brand, with an emphasis on clear product information and an uncomplicated shopping experience.
 
-<div class="project-preview">
-  <iframe src="https://jeshanfahmad.github.io/is117-my-brand-studio/" title="Everyday Version A live website preview" loading="lazy"></iframe>
-</div>
-
 - [View Version A](https://jeshanfahmad.github.io/is117-my-brand-studio/)
 - [View Version B](https://jeshanfahmad.github.io/is117-my-brand-studio-versionB/)
 - [View the GitHub repository](https://github.com/JeshanFAhmad/is117-my-brand-studio)
-
-### White T-Shirt Brand Research
-
-Research covering the Everyday brand identity, target audience, competitor examples, and design decisions.
-
-- [View the research repository](https://github.com/JeshanFAhmad/117-white-tshirt-reasearch)
 
 ## Connect
 
