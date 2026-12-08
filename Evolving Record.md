@@ -280,3 +280,24 @@ To be added when confirmed by the group.
 This project connects research, design decisions, implementation, and review. Everyday focuses on a simple product and a clear shopping experience. AI Career Atlas organizes research about AI-related careers and provides evidence of my interest in technology and software development. The wider portfolio should connect these projects so visitors can understand both the work and the process behind it.
 
 The next stage is not simply adding more features. It is making the purpose of each project clear, checking that visitors can find important information, recording actual peer feedback, and keeping evidence of decisions and revisions. I will update this record as those steps are completed rather than describing planned work as finished.
+
+
+## 14. December 7, 2026 — Homepage Feedback and Revision
+
+**Feedback received:** The homepage should immediately identify the portfolio owner, explain their professional direction, introduce them briefly, and make professional links and contact materials easy to find.
+
+**Changes made:**
+- Replaced the AI Career Atlas-only homepage hero with **Jeshan Ahmad — Student Developer | Aspiring AI Engineer**.
+- Added a short introduction describing an interest in software development, artificial intelligence, and practical problem-solving.
+- Added prominent links to the GitHub profile and project sections.
+- Added project summaries and direct links for AI Career Atlas, the Everyday storefront, and the white T-shirt research.
+- Updated the site title, description, navigation, GitHub social link, and footer to identify the site as a personal portfolio while keeping the AI career research pages available.
+
+**Not added yet:** A professional portrait, LinkedIn profile link, downloadable résumé PDF, and direct contact button still need the owner's actual image, profile URL, résumé file, and preferred contact address. No placeholder destinations were added.
+
+**Verification:** The GitHub file updates were accepted on the main branch. The published GitHub Pages build and the updated page still need to be checked after deployment.
+
+**Updated files:**
+- [Homepage](https://github.com/JeshanFAhmad/is117-portfolio/blob/main/docs/index.md)
+- [VitePress configuration](https://github.com/JeshanFAhmad/is117-portfolio/blob/main/docs/.vitepress/config.js)
+- [Published portfolio](https://jeshanfahmad.github.io/is117-portfolio/)
