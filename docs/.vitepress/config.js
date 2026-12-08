@@ -1,13 +1,14 @@
 import { defineConfig } from 'vitepress'
 
 export default defineConfig({
-  title: 'AI Career Atlas',
-  description: 'Explore emerging careers and roles across the AI industry.',
+  title: 'Jeshan Ahmad | Portfolio',
+  description: 'Portfolio of Jeshan Ahmad, a student developer exploring software development and artificial intelligence.',
   base: '/is117-portfolio/',
   cleanUrls: true,
   themeConfig: {
     nav: [
-      { text: 'Explore roles', link: '/roles/' },
+      { text: 'Home', link: '/' },
+      { text: 'Explore AI roles', link: '/roles/' },
       { text: 'Career guide', link: '/guide/' },
       { text: 'About', link: '/about' }
     ],
@@ -26,8 +27,12 @@ export default defineConfig({
         { text: 'Portfolio plan', link: '/guide/portfolio-plan' }
       ] }]
     },
-    socialLinks: [{ icon: 'github', link: 'https://github.com/JeshanFAhmad/is117-portfolio' }],
-    footer: { message: 'An evolving, student-friendly field guide to AI careers.', copyright: 'Built for learning and career exploration' }
+    socialLinks: [
+      { icon: 'github', link: 'https://github.com/JeshanFAhmad' }
+    ],
+    footer: {
+      message: 'Portfolio and selected project work by Jeshan Ahmad.',
+      copyright: 'Built with VitePress'
+    }
   }
 })
-
