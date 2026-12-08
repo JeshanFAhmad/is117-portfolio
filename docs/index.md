@@ -60,6 +60,21 @@ A storefront project built around a simple white T-shirt brand, with an emphasis
 
 - [View the GitHub repository](https://github.com/JeshanFAhmad/is117-my-brand-studio)
 
+### Group Project - Textbook Store
+
+With a group of people, we built storefronts that developed websites for buying textbooks online. This is my website I built for the project
+
+- [Repository](https://github.com/JeshanFAhmad/textbook-store)
+  
+- [Live Website](https://jeshanfahmad.github.io/textbook-store/)
+  Previews:
+  <img width="937" height="497" alt="image" src="https://github.com/user-attachments/assets/792bf36d-0e84-45b4-b669-af7b64c6ed35" />
+
+  <img width="938" height="495" alt="image" src="https://github.com/user-attachments/assets/8f2d66a3-99e0-4918-9bff-c2abe6f326d7" />
+
+
+
+
 ## Connect
 
 - [GitHub Profile](https://github.com/JeshanFAhmad)
