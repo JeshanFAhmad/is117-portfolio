@@ -38,8 +38,6 @@ My current career goal is to work toward becoming an **AI Engineer**. I’m also
 
 [Github Profile](https://github.com/JeshanFAhmad)
 
-<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/405ca78f-9e5e-46d5-816b-9307a4252819" />
-
 [My Resume](https://github.com/user-attachments/files/36145181/JeshanResume.pdf)
 
 Brief Preview:
