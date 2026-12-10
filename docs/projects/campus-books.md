@@ -1,5 +1,3 @@
-<img width="1906" height="954" alt="image" src="https://github.com/user-attachments/assets/636e0ffd-63a6-40f6-a0ca-69f467e05db9" /># Campus Books — Online Bookstore Project
-
 ## Project Overview
 
 For this group project, we developed two online bookstore websites for college students to browse textbooks, search for books, review book details, manage a shopping cart, and try a demo checkout. The goal was to create a straightforward bookstore experience while practicing web development, GitHub collaboration, user experience design, testing, and peer feedback.
