@@ -1,4 +1,4 @@
-# Campus Books — Online Bookstore Project
+<img width="1906" height="954" alt="image" src="https://github.com/user-attachments/assets/636e0ffd-63a6-40f6-a0ca-69f467e05db9" /># Campus Books — Online Bookstore Project
 
 ## Project Overview
 
@@ -25,6 +25,11 @@ The plan describes both website versions and the shared goal of helping students
 
 - **Live website:** [https://cs0759.github.io/Group-Business-A/](https://cs0759.github.io/Group-Business-A/)
 - **GitHub repository:** [https://github.com/cs0759/Group-Business-A](https://github.com/cs0759/Group-Business-A)
+<img width="1906" height="948" alt="image" src="https://github.com/user-attachments/assets/28f08eb6-f141-487f-87eb-467e1caddbab" />
+<img width="1906" height="954" alt="image" src="https://github.com/user-attachments/assets/6c07a70b-8e95-46c7-bf15-4c99a0948ed9" />
+<img width="411" height="953" alt="image" src="https://github.com/user-attachments/assets/1fe617ad-5ccf-4886-bc7a-18fba124ad91" />
+
+
 
 Version A is an online bookstore concept focused on college students and affordable reading materials. Its features include:
 
@@ -41,6 +46,11 @@ Version A is an online bookstore concept focused on college students and afforda
 
 - **Live website:** [https://jeshanfahmad.github.io/textbook-store/](https://jeshanfahmad.github.io/textbook-store/)
 - **GitHub repository:** [https://github.com/JeshanFAhmad/textbook-store](https://github.com/JeshanFAhmad/textbook-store)
+<img width="1907" height="949" alt="image" src="https://github.com/user-attachments/assets/37234fb4-69d9-4db5-8014-370de38ee890" />
+<img width="949" height="856" alt="image" src="https://github.com/user-attachments/assets/f1f74c03-a70a-41c1-99e0-11e6fe247db5" />
+<img width="804" height="706" alt="image" src="https://github.com/user-attachments/assets/eecd012a-9a00-427d-be80-2dbbaf65f24a" />
+
+
 
 Version B is an online bookstore designed to help students find and organize college textbooks. Its features include:
 
