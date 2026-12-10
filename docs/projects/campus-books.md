@@ -24,7 +24,8 @@ Both websites were published using GitHub Pages and provide the same general cus
 
 I was responsible for developing and maintaining the Campus Books website and managing its GitHub repository. I also tested Ceren's Undergrad Bookstore website and provided feedback about areas that could be improved.
 
-I also made a section of slides going over my website: [IS-117 Group Presentation: Campus Books Section](https://docs.google.com/presentation/d/104DgkHz3X8TMpuPuFM8ffxqvUJkqswmgMIuHZStcXOg/edit?slide=id.h5fab5a324be9e2b3_0_1012#slide=id.h5fab5a324be9e2b3_0_1012)
+### Slides Contribution
+[IS-117 Group Presentation: Campus Books Section](https://docs.google.com/presentation/d/104DgkHz3X8TMpuPuFM8ffxqvUJkqswmgMIuHZStcXOg/edit?slide=id.h5fab5a324be9e2b3_0_1012#slide=id.h5fab5a324be9e2b3_0_1012)
 
 My improvements to Campus Books were based on two GitHub feedback issues:
 
