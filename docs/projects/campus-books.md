@@ -1,3 +1,5 @@
+# Group Project Websites
+
 ## Project Overview
 
 For this group project, we developed two online bookstore websites for college students to browse textbooks, search for books, review book details, manage a shopping cart, and try a demo checkout. The goal was to create a straightforward bookstore experience while practicing web development, GitHub collaboration, user experience design, testing, and peer feedback.
