@@ -37,6 +37,8 @@ I enjoy projects that bring together creative thinking and technical problem-sol
 My current career goal is to work toward becoming an **AI Engineer**. I’m also exploring **AI Forward Deployed Engineering**, a path that combines technical development with understanding real-world needs and building practical solutions.
 
 [Github Profile](https://github.com/JeshanFAhmad)
+<img width="942" height="481" alt="image" src="https://github.com/user-attachments/assets/55e16ef2-29e5-4a76-818c-72cc5109ea8d" />
+
 
 [My Resume](https://github.com/user-attachments/files/36145181/JeshanResume.pdf)
 
