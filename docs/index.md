@@ -31,6 +31,7 @@ features:
 
 ## About Me
 
+I am a CS Major at NJIT. 
 I enjoy projects that bring together creative thinking and technical problem-solving. Through coursework and personal projects, I’m developing experience with programming, web development, research, and designing useful digital experiences.
 
 My current career goal is to work toward becoming an **AI Engineer**. I’m also exploring **AI Forward Deployed Engineering**, a path that combines technical development with understanding real-world needs and building practical solutions.
