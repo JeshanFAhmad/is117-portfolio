@@ -88,6 +88,8 @@ The changes are documented in these commits:
 I also contributed to the group presentation:
 
 [IS-117 Group Presentation — Campus Books Section](https://docs.google.com/presentation/d/104DgkHz3X8TMpuPuFM8ffxqvUJkqswmgMIuHZStcXOg/edit?slide=id.h5fab5a324be9e2b3_0_1012#slide=id.h5fab5a324be9e2b3_0_1012)
+<img width="1196" height="673" alt="image" src="https://github.com/user-attachments/assets/ca031a50-d2d3-4adc-b66a-46070a64f463" />
+
 
 ## Peer Feedback and Testing
 
