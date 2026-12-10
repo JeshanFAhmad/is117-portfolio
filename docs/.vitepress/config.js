@@ -9,6 +9,7 @@ export default defineConfig({
     nav: [
       { text: 'Home', link: '/' },
       { text: 'Everyday Store', link: '/projects/everyday-store' },
+      { text: 'Campus Books', link: '/projects/campus-books' },
       { text: 'Portfolio Article', link: '/projects/portfolio-improvements' },
       { text: 'Explore AI roles', link: '/roles/' },
       { text: 'Career guide', link: '/guide/' },
