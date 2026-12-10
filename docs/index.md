@@ -53,7 +53,7 @@ A storefront project built around a simple white T-shirt brand, with an emphasis
 - [View Version A](https://jeshanfahmad.github.io/is117-my-brand-studio/)
   
   Version A Preview:
-  <img width="1909" height="958" alt="image" src="https://github.com/user-attachments/assets/2c4384ae-feb2-44b5-9695-e0c312d4aa64" />
+  <img width="1907" height="955" alt="image" src="https://github.com/user-attachments/assets/af707858-886f-4bfc-8f2a-86f6342faf3e" />
 
 - [View Version B](https://jeshanfahmad.github.io/is117-my-brand-studio-versionB/)
   
