@@ -37,6 +37,12 @@ My current career goal is to work toward becoming an **AI Engineer**. I’m also
 
 ## Projects
 
+### Portfolio Development and Improvements
+
+A project article documenting the development of my portfolio, career goals, peer feedback, and improvements.
+
+- [Read the Portfolio Improvements Article](/projects/portfolio-improvements)
+
 ### AI Career Atlas
 
 A career-research website that organizes information about emerging AI roles, skills, tools, and ways to compare real job descriptions.
