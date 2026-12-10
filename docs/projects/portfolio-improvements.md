@@ -98,15 +98,19 @@ A professional portrait and optional personal photograph have not yet been added
 
 ## Career Direction and Employer Research
 
-My primary career goal is to become an AI Engineer. My secondary career interest is AI Forward Deployed Engineer.
+My primary career goal is to become an **AI Engineer**. I am also interested in **AI Forward Deployed Engineering**, which combines AI development with solving real-world problems for clients.
 
-I used career research and employer job descriptions to understand the responsibilities and technical skills associated with these positions.
+**Employer: Accenture**
 
-**Employer posting and influential task:**
+**Job Listing:** [Early Talent AI Native Engineer](https://www.accenture.com/us-en/careers/jobdetails?id=R00372691_en)
 
-[ADD THE LINK TO THE REAL EMPLOYER JOB POSTING HERE]
+This position interests me because it involves developing AI-powered applications, integrating APIs, programming, and testing software solutions.
 
-[EXPLAIN ONE SPECIFIC TASK FROM THAT JOB POSTING THAT INFLUENCED YOUR PORTFOLIO.]
+**Influential Job Responsibility and Portfolio Connection**
+
+One responsibility that influenced my portfolio was developing applications that solve practical problems for users. My Everyday T-shirt Store and Textbook Store projects demonstrate my experience building websites, creating user-friendly interfaces, and implementing interactive features.
+
+This position aligns with my interest in combining technology, creativity, and problem-solving while developing my skills in AI engineering.
 
 ## Development and AI Usage
 
