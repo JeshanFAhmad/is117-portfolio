@@ -46,6 +46,8 @@ A career-research website that organizes information about emerging AI roles, sk
 
 ### Everyday — White T-Shirt Store
 
+- [Read the Everyday Project Article](/projects/everyday-store)
+
 A storefront project built around a simple white T-shirt brand, with an emphasis on clear product information and an uncomplicated shopping experience.
 
 - [View Version A](https://jeshanfahmad.github.io/is117-my-brand-studio/)
