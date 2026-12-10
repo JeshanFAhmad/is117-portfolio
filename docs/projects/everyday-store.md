@@ -11,7 +11,13 @@ The intended audience is casual wearers looking for a basic white T-shirt. The m
 Two versions of the Everyday storefront were developed to explore different design approaches and improve the presentation of the brand.
 
 - **Version A:** [Visit the Version A website](https://jeshanfahmad.github.io/is117-my-brand-studio/)
+<img width="1262" height="947" alt="image" src="https://github.com/user-attachments/assets/1d224ab5-99a3-4040-854d-a8da7b78b8dc" />
+
+
+
 - **Version B:** [Visit the Version B website](https://jeshanfahmad.github.io/is117-my-brand-studio-versionB/)
+<img width="1246" height="717" alt="image" src="https://github.com/user-attachments/assets/64025414-2cde-45ea-b53b-c322355ea9ef" />
+
 
 The source code for both versions is available through GitHub:
 
@@ -47,6 +53,10 @@ Version A includes a basic product interaction that allows visitors to:
 2. Select a size (S, M, L, or XL).
 3. Add the product to the demo bag.
 4. View the selected item in the demo bag.
+
+<img width="480" height="241" alt="image" src="https://github.com/user-attachments/assets/8fd8efee-abec-42c0-a68f-9622e0841848" />
+<img width="1169" height="710" alt="image" src="https://github.com/user-attachments/assets/06ce9355-8091-49e1-9dba-217eed451a4c" />
+
 
 The displayed product price is $28. The shopping interaction uses fictional product information and does not process payments or collect personal information. The demo bag resets when the page is reloaded.
 
