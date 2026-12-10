@@ -70,6 +70,10 @@ A storefront project built around a simple white T-shirt brand, with an emphasis
 
 ### Group Project - Textbook Store
 
+A group project documenting the development of two textbook bookstore websites, my contributions to Campus Books, peer feedback, and improvements made to both versions.
+
+[Read the Campus Books Project Article](/projects/campus-books)
+
 With a group of people, we built storefronts that developed websites for buying textbooks online. This is my website I built for the project
 
 - [Repository](https://github.com/JeshanFAhmad/textbook-store)
