@@ -129,7 +129,6 @@ I checked the published website and its project links. However, there was no ind
 Some improvements remain incomplete:
 
 - LinkedIn profile link.
-- Downloadable résumé.
 - Direct contact button.
 
 These items represent areas for future improvement rather than completed features.
