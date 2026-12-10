@@ -1,63 +1,77 @@
 # Everyday — White T-Shirt Store
 
-## Project overview
+## Project Overview
 
-Everyday is a simple online storefront concept for a white T-shirt brand. The project was developed to create a clear, approachable shopping experience for college students looking for a basic shirt for everyday use. The design focuses on simplicity, affordability, comfort, and easy navigation.
+Everyday is a simple online storefront for a white T-shirt brand. The project was developed to give customers an opportunity to explore a product and experience a straightforward shopping process. The website uses a simple and consistent design to establish a recognizable brand identity.
 
-The website is a class project and shopping demonstration. It is not a real store and does not process payments.
+The intended audience is casual wearers looking for a basic white T-shirt. The main goal is to provide visitors with an easy way to view the product, select a size, and add it to a demonstration shopping bag.
 
-## Website versions
+## Website Versions
 
-The project has two website versions that were developed separately.
+Two versions of the Everyday storefront were developed to explore different design approaches and improve the presentation of the brand.
 
-- **[Open Version A](https://jeshanfahmad.github.io/is117-my-brand-studio/)**
-- **[Open Version B](https://jeshanfahmad.github.io/is117-my-brand-studio-versionB/)**
+- **Version A:** [Visit the Version A website](https://jeshanfahmad.github.io/is117-my-brand-studio/)
+- **Version B:** [Visit the Version B website](https://jeshanfahmad.github.io/is117-my-brand-studio-versionB/)
 
-Source repositories:
+The source code for both versions is available through GitHub:
 
-- [Version A GitHub repository](https://github.com/JeshanFAhmad/is117-my-brand-studio)
-- [Version B GitHub repository](https://github.com/JeshanFAhmad/is117-my-brand-studio-versionB)
+- [Version A Repository](https://github.com/JeshanFAhmad/is117-my-brand-studio)
+- [Version B Repository](https://github.com/JeshanFAhmad/is117-my-brand-studio-versionB)
 
-## Intended customer and task
+After considering the two versions, **Version A is the intended choice for the final Everyday storefront**. It provides the preferred direction for the brand's presentation, including its homepage structure, product information, and lifestyle photography. Version B remains an alternative that can be used for comparison, but Version A is the version I would move forward with for the project.
 
-The intended customer is a college student who wants to browse a basic white T-shirt and try a straightforward online shopping flow.
+This is a current project decision rather than a conclusion based on completed outside customer testing.
 
-The main customer task is to find the T-shirt, choose a size, add it to the demo shopping bag, and review the selected item and total before checkout.
+## Feedback and Improvements
 
-## Design and shopping experience
+GitHub issues were used to organize feedback and identify areas for improvement.
 
-The Everyday brand uses a minimal visual style so the product remains the focus. The design direction emphasizes:
+- [Version A Feedback — Issue #11](https://github.com/JeshanFAhmad/is117-my-brand-studio/issues/11)
+- [Version A Feedback — Issue #10](https://github.com/JeshanFAhmad/is117-my-brand-studio/issues/10)
 
-- A simple white T-shirt as the main product.
-- Clear product information and size choices.
-- A straightforward path from the product page to the shopping bag.
-- Casual, approachable branding intended for everyday use.
+Although feedback was documented, I did not reach out to another person to test both websites. Therefore, I cannot claim that the improvements or the selection of Version A were based on observations from an outside customer.
 
-The project demonstrates a shopping flow rather than a functioning commercial checkout. Product and order information are for demonstration purposes only. No real payment is collected.
+I continued developing Version A by making additional modifications. Some of the major changes can be seen in these commits:
 
-## Feedback and development
+1. [Homepage Content and Structure](https://github.com/JeshanFAhmad/is117-my-brand-studio/commit/06a97fefc3e159520e9f631997f7697480c27201) — Updated the homepage content, reorganized sections, improved product descriptions, and added a lifestyle photography section to give the brand a clearer identity.
+2. [Lifestyle Photography Styling](https://github.com/JeshanFAhmad/is117-my-brand-studio/commit/6392d5e7ca8a56b5d554bfdee7a2f9c854a67ea8) — Added CSS styling for the photography section, including image layouts, captions, spacing, and responsive layouts for different screen sizes.
+3. [Mobile Layout Improvements](https://github.com/JeshanFAhmad/is117-my-brand-studio/commit/5f5e7fdc1b94c417c2a2be3278fa2f4540fca3f2) — Fixed horizontal overflow problems on smaller screens by adjusting grid layouts, text sizing, image sizing, and element spacing.
 
-Feedback and development work were tracked through the project repositories. Examples include:
+These modifications helped make Version A more visually complete and improved its presentation on smaller screens. They also contributed to my decision to use Version A as the preferred version.
 
-- [Feedback issue #11](https://github.com/JeshanFAhmad/is117-my-brand-studio/issues/11)
-- [Feedback issue #10](https://github.com/JeshanFAhmad/is117-my-brand-studio/issues/10)
+## Shopping Experience
 
-Selected Version A commits:
+Version A includes a basic product interaction that allows visitors to:
 
-- [Homepage development](https://github.com/JeshanFAhmad/is117-my-brand-studio/commit/06a97fefc3e159520e9f631997f7697480c27201)
-- [Lifestyle styling](https://github.com/JeshanFAhmad/is117-my-brand-studio/commit/6392d5e7ca8a56b5d554bfdee7a2f9c854a67ea8)
-- [Mobile layout improvements](https://github.com/JeshanFAhmad/is117-my-brand-studio/commit/5f5e7fdc1b94c417c2a2be3278fa2f4540fca3f2)
+1. View the white T-shirt.
+2. Select a size (S, M, L, or XL).
+3. Add the product to the demo bag.
+4. View the selected item in the demo bag.
 
-No outside customer test of both versions is being claimed here. The two versions are available for comparison, but a final launch decision should be based on an actual user test and a review of the remaining issues.
+The displayed product price is $28. The shopping interaction uses fictional product information and does not process payments or collect personal information. The demo bag resets when the page is reloaded.
 
-## What I learned
+This provides a demonstration of the main customer task: selecting a product and reviewing it in the shopping bag before checkout.
 
-This project provided experience with building and presenting a branded storefront, organizing product information, and thinking through the steps a customer takes when shopping online. It also showed the importance of testing the complete customer flow, checking the layout on smaller screens, and using feedback to guide improvements.
+## Development and Testing
 
-## Project links
+While developing the site, I looked at and edited both the homepage, photography page, and mobile interface of Version A. I also thought of Version B as one of the potential choices when making the decision regarding which one of the sites to take further.
 
-- [Version A live website](https://jeshanfahmad.github.io/is117-my-brand-studio/)
-- [Version B live website](https://jeshanfahmad.github.io/is117-my-brand-studio-versionB/)
-- [Version A source code](https://github.com/JeshanFAhmad/is117-my-brand-studio)
-- [Version B source code](https://github.com/JeshanFAhmad/is117-my-brand-studio-versionB)
-- [Everyday brand research](https://github.com/JeshanFAhmad/117-white-tshirt-reasearch)
+However, both websites were not reviewed by any external customer. That is why I did not get any feedback regarding what issues a customer can face during usage of each of the stores.
+
+As a result of my own analysis of both websites, I picked up Version A as the preferable site for the final product. What would be really useful next would be the completion of the task by an external customer without any help from our team.
+
+## AI Usage and Limitations
+
+AI tools were used to assist with website development, troubleshooting, and improving parts of the code. I reviewed the suggested changes and worked on integrating them into the project.
+
+One limitation is that the website is a classroom demonstration rather than a complete online store. It does not process real payments, collect customer information, or provide a full commercial ordering system.
+
+## Final Result
+
+The Everyday project is composed of two deployed storefronts and their GitHub repositories. After considering both of them, Version A becomes the chosen direction of the final project.
+
+In Version A, there is an inclusion of the desired homepage look, products' information, lifestyle photos, and mobile version improvements. This version contains the necessary demonstration of the purchase that allows doing the customer task, i.e., selecting a shirt's size and checking the product in the demo bag.
+
+Though the testing of the customer task by an outside user is still not done, the chosen direction of Version A sets the way of the project's further work. The future improvements will be related to the testing of the customer task by an outside user and then changing the site according to his/her feedback.
+
+From this project, I have learned a lot about web development, comparing websites, change management on GitHub, and about choosing and testing the website according to the customers' needs.
