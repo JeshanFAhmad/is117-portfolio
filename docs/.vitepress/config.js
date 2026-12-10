@@ -8,7 +8,8 @@ export default defineConfig({
   themeConfig: {
     nav: [
       { text: 'Home', link: '/' },
-      { text: 'Projects', link: '/projects/everyday-store' },
+      { text: 'Everyday Store', link: '/projects/everyday-store' },
+      { text: 'Portfolio Article', link: '/projects/portfolio-improvements' },
       { text: 'Explore AI roles', link: '/roles/' },
       { text: 'Career guide', link: '/guide/' },
       { text: 'About', link: '/about' }
