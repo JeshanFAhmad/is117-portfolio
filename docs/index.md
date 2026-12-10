@@ -37,6 +37,14 @@ My current career goal is to work toward becoming an **AI Engineer**. I’m also
 
 <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/405ca78f-9e5e-46d5-816b-9307a4252819" />
 
+[My Resume](https://github.com/user-attachments/files/36145181/JeshanResume.pdf)
+
+Brief Preview:
+
+<img width="680" height="247" alt="image" src="https://github.com/user-attachments/assets/1e186388-e483-41ec-b1dd-13e7b8314634" />
+
+
+
 ## Projects
 
 ### Portfolio Development and Improvements
