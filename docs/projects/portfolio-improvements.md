@@ -128,7 +128,6 @@ I checked the published website and its project links. However, there was no ind
 
 Some improvements remain incomplete:
 
-- Professional portrait.
 - LinkedIn profile link.
 - Downloadable résumé.
 - Direct contact button.
